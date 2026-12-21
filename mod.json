@@ -1,0 +1,25 @@
+{
+  "geode": "5.11.2",
+  "gd": {
+    "win": "2.2081"
+  },
+  "version": "v1.0.0",
+  "id": "player.xatextk",
+  "name": "xatextk",
+  "developer": "Player",
+  "description": "Input buffer with an F9 menu.",
+  "settings": {
+    "enabled": {
+      "type": "bool",
+      "name": "Enabled",
+      "default": true
+    },
+    "ticks": {
+      "type": "int",
+      "name": "Buffer ticks",
+      "default": 24,
+      "min": 1,
+      "max": 120
+    }
+  }
+}
