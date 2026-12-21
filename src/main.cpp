@@ -160,6 +160,7 @@ class $modify(CCKeyboardDispatcher) {
         return CCKeyboardDispatcher::dispatchKeyboardMSG(key, down, repeat, time);
     }
 };
+
 #include <Geode/modify/PauseLayer.hpp>
 
 class $modify(XatextkPause, PauseLayer) {
@@ -174,10 +175,8 @@ class $modify(XatextkPause, PauseLayer) {
             ButtonSprite::create("xatextk"), [](auto) {
                 if (auto popup = XatextkMenu::create()) popup->show();
             });
-        button->setScale(.7f);
-        button->m_baseScale = .7f;
         auto size = CCDirector::get()->getWinSize();
-        button->setPosition({ 50.f, size.height - 25.f });
+        button->setPosition({ 60.f, size.height - 25.f });
         menu->addChild(button);
     }
 };
